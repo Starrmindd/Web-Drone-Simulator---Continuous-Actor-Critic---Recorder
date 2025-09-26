@@ -1,0 +1,3 @@
+body { background: #f8f9fa; }
+canvas { background: linear-gradient(#e9ecef, #ffffff); display:block; margin:0 auto; border:1px solid #ccc; }
+#viewer { border:1px solid #bbb; }
